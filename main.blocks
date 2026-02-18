@@ -1,0 +1,43 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="srH~R(9EZ3,wwyL*+,;}">y</variable><variable id="7l3a2VHX=18333r%p7H4">x</variable></variables><block type="device_button_event" id="20+Y3|C;XM0hyt7AiPA5" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="music_playable_play_default_bkg" id=",0dl8vVA$}6Q8wyO9ar."><field name="playbackMode">music.PlaybackMode.InBackground</field><value name="toPlay"><shadow type="device_builtin_melody_playable" id="qhO0V7Ho{|_BNqS#7R`~"><field name="melody">Melodies.Ringtone</field></shadow></value><next><block type="controls_repeat_ext" id="/2.hyOKpK(t6b]ab90ti"><value name="TIMES"><shadow type="math_whole_number" id="4~4y[?;dj*D?MNF~E(G="><field name="NUM">10</field></shadow></value><statement name="DO"><block type="device_show_leds" id="s(6Y?Qrk:TGl5en4(nzg"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="-i5}2%/I?.k^)!J|Lqf@"><field name="LEDS">`
+        . . . . . 
+        . # # # . 
+        . # # # . 
+        . # # # . 
+        . . . . .
+        `</field><next><block type="device_pause" id="[g]GAa/RbB7B,*/?]YN;"><value name="pause"><shadow type="timePicker" id="bVszFC?`Hs|4#Xcuohb^"><field name="ms">100</field></shadow></value><next><block type="device_show_leds" id="o~7db:q3lC|0/H_j:Hd0"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # #
+        `</field><next><block type="device_pause" id="rpOU:QyRKo{wY[Byxnz;"><value name="pause"><shadow type="timePicker" id="f}ukGt8j$eb@C9{F[lW!"><field name="ms">1000</field></shadow></value><next><block type="device_show_leds" id="KXa/@M+i_V[ukpVQvbOb"><field name="LEDS">`
+        . . . . . 
+        . # # # . 
+        . # # # . 
+        . # # # . 
+        . . . . .
+        `</field><next><block type="device_pause" id="ZRfD_FvTxj9i(t4KewtF"><value name="pause"><shadow type="timePicker" id="v1[zRsodr)~qQXU(aK;y"><field name="ms">1000</field></shadow></value><next><block type="device_show_leds" id="{*Yrnzp~gz$5fHc?I7$_"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="T|+Gz5O~u~[b:.asSNAx"><value name="pause"><shadow type="timePicker" id="!bVHaHft(r#V3yX5L2bH"><field name="ms">1000</field></shadow></value><next><block type="device_pause" id="*njiLsF_#/o;e$B*nd/T"><value name="pause"><shadow type="timePicker" id="+W[ZFaTg)PQ0Q]SNb;^m"><field name="ms">500</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block></next></block></statement></block><block type="device_button_event" id="K_l+^FNk|?.0?beIf=FA" x="480" y="-12"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="music_playable_play_default_bkg" id="TSHNbU|3:BXmKzIAvy)v"><field name="playbackMode">music.PlaybackMode.InBackground</field><value name="toPlay"><shadow type="device_builtin_melody_playable" id="=#?gPX@(vgpZost3/F*$"><field name="melody">Melodies.BaDing</field></shadow></value><next><block type="device_clear_display" id="avm43q*3MV+I,E_Yl~$9"><next><block type="device_pause" id="7g#;ER{@wKyX0Ht5@XGu"><value name="pause"><shadow type="timePicker" id="VUjE#1)-J|+xpypK/^a}"><field name="ms">100</field></shadow></value><next><block type="device_print_message" id="aR3]AVM+pVXQSH^Qj93H"><value name="text"><shadow type="text" id="Xz!gJSpGw[vq-Ya,id,u"><field name="TEXT">Hello!</field></shadow></value></block></next></block></next></block></next></block></statement></block><block type="device_button_event" id="sLJsr;ZjN!BUGmMa~HE9" x="962" y="-14"><field name="NAME">Button.AB</field><statement name="HANDLER"><block type="controls_if" id="pR!ZlA6,G1BC}Ce?c3%."><mutation else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="ae+t9Y.E9`=$EpgLi^S3"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="HIO$i:;Ur0[-{)eEp(6$"><field name="OP">LT</field><value name="A"><shadow type="math_number" id="?jm]F6;9t5$E7lez|l~A"><field name="NUM">0</field></shadow><block type="device_get_light_level" id="PdR*8utw2AM_lQEdnP7!"></block></value><value name="B"><shadow type="math_number" id="N9X}]`DX~U4Uk~}y6ec9"><field name="NUM">50</field></shadow></value></block></value><statement name="DO0"><block type="music_playable_play_default_bkg" id="Q2$Ruahar)6h_o91ogGn"><field name="playbackMode">music.PlaybackMode.InBackground</field><value name="toPlay"><shadow type="device_builtin_melody_playable" id="hn2RaZnY!@ilGuEiD.F*"><field name="melody">Melodies.PowerDown</field></shadow></value><next><block type="device_show_leds" id="ogV,Lb$VYp*%1vN]qNsv"><field name="LEDS">`
+        . . # # . 
+        . . . # # 
+        . . . # # 
+        . . . # # 
+        . . # # .
+        `</field></block></next></block></statement><statement name="ELSE"><block type="music_playable_play_default_bkg" id="/f/n,07JVK^(L@1}|Sa="><field name="playbackMode">music.PlaybackMode.InBackground</field><value name="toPlay"><shadow type="device_builtin_melody_playable" id="^W:Phj|YbgfY,]JqGz?J"><field name="melody">Melodies.PowerUp</field></shadow></value><next><block type="device_show_leds" id="KIJsM{FqSKNJP7;Bg}!z"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # #
+        `</field><next><block type="radio_datagram_send_value" id="{d/wRcGdoUVk^Zw[uY{,"><value name="name"><shadow type="text" id="Xlu4)lxl{@s(nXHKWDRu"><field name="TEXT">106.1</field></shadow></value><value name="value"><shadow type="math_number" id="obbJ/Rl$K/$bo@JE7y3}"><field name="NUM">0</field></shadow></value><next><block type="basic_show_icon" id="2aTXlU5?^aolOVC69_[s"><field name="i">IconNames.Chessboard</field><next><block type="music_playable_play" id="6|r16ypw|BBA?QbD(xZ+"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_string_playable" id="jZ87mLsqX+ptFVf@.kk9" disabled-reasons="pxt_automatic_disabled"><value name="melody"><shadow type="melody_editor" id="3W-5D@e(pVc[R~U$f|-`"><field name="melody">"- - - - - - - - "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="h8wj=j%$ivOzY,GRW4rq" disabled-reasons="pxt_automatic_disabled"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></shadow><block type="music_string_playable" id="yiQ5iA6k[K68(TA?gnPT"><value name="melody"><shadow type="melody_editor" id="Uf-qsjebiZvSnA)hA,3Q"><field name="melody">"- - - - - - - - "</field></shadow><block type="melody_editor" id="Dv4wiSSdKkPJ|%:`l1W;"><field name="melody">"G B A G C5 B A B "</field></block></value><value name="bpm"><shadow type="math_number_minmax" id="LS!$PGnM1n^z%,8Od?Cn"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></block></value></block></next></block></next></block></next></block></next></block></statement><next><block type="device_pause" id="W-.N{QtXgubA-$3A)E.3"><value name="pause"><shadow type="timePicker" id="A+o*{!5GDl39`]%LSA;b"><field name="ms">5000</field></shadow></value></block></next></block></statement></block><block type="pxt-on-start" id="hQXTye^7#6nl?s0GQTZK" x="-346" y="84"><statement name="HANDLER"><block type="basic_show_icon" id="!rh]5pMcX,!OT[zi5IRx"><field name="i">IconNames.Happy</field></block></statement></block><block type="device_gesture_event" id="KaHj@.%/XP)|(0+7#ebr" x="475" y="341"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="music_playable_play_default_bkg" id="UyE!elTACq14h1f`,,{("><field name="playbackMode">music.PlaybackMode.InBackground</field><value name="toPlay"><shadow type="device_builtin_melody_playable" id="RAZEMV-Gu4I55=[F%872"><field name="melody">Melodies.JumpUp</field></shadow></value><next><block type="basic_show_icon" id="St5WT_ZHMp3BN*4=Yy84"><field name="i">IconNames.Surprised</field><next><block type="device_pause" id="Jow[J.}CL#FMOHY*?!b;"><value name="pause"><shadow type="timePicker" id="~ksSh-S{a`dhE6;-|?xb"><field name="ms">1000</field></shadow></value><next><block type="device_clear_display" id="c^I(X8fMF4:nMa~3OY$d"></block></next></block></next></block></next></block></statement></block></xml>
